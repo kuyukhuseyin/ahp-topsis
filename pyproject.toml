@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ahp-topsis"
+version = "0.1.0"
+authors = [
+    { name="Huseyin Kuyuk", email="kuyukhuseyin@outlook.com" }
+]
+description = "Python library for AHP and TOPSIS multi-criteria decision making methods."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+dependencies = [
+    "numpy>=1.23"
+]
+
+[project.urls]
+Homepage = "https://github.com/kuyukhuseyin/ahp-topsis"
